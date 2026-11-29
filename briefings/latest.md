@@ -1,5 +1,5 @@
 ---
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 **US Currency Exchange Rate:**
@@ -8,20 +8,20 @@ date: 2026-11-29
 <br>
 
 **Mastercard Exchange Rate:**
-- 1 USD = 1,388.12 KRW
+- 1 USD = 1,389.66 KRW
 
 <br>
 
 **KEB Hana Exchange Rate:**
-- 1 USD = 1,323.50 KRW (electronic transfer)
-- 1 USD = 1,313.12 KRW (cash at branch)
+- 1 USD = 1,325.40 KRW (electronic transfer)
+- 1 USD = 1,315.08 KRW (cash at branch)
 
 <br>
 
 | Provider | Balance | Spend |
 |----------|---------|-------|
-| DeepSeek | $54.71 | — |
-| OpenRouter | $3.75 | $71.25 |
+| DeepSeek | $51.82 | — |
+| OpenRouter | $1.62 | $73.38 |
 
 <br>
 
@@ -39,7 +39,7 @@ date: 2026-11-29
 
 **🔴 Korea Job Postings** — [View postings →](https://careers-empowerai.icims.com/jobs/search?hashed=-435597316)
 
-0 Korea roles, 16th day — Jongno-gu search returns "no jobs found."
+0 Korea roles, 17th day — Jongno-gu search returns "No Results."
 
 <br>
 
@@ -51,7 +51,7 @@ HTTP 410 Gone — all ten prior Korea IDs (8343–8350, 8517–8518) still 410.
 
 **🟢 Latest News**
 
-No new release. Homepage now leads with the July 7 *Highlight Technologies* acquisition; newest item is still *Top CFO to Watch* (Oct 26).
+No new release. Newest item is still *Top CFO to Watch* (Oct 26).
 
 **Pamela Rothka named a Top CFO to Watch in 2026** — October 26, 2026 · WashingtonExec honors Empower AI's chief financial officer.
 [Read more →](https://www.empower.ai/insights/pamela-rothka-top-cfos-to-watch-2026/)
@@ -82,18 +82,18 @@ No new release. Homepage now leads with the July 7 *Highlight Technologies* acqu
 
 [Search SAM.gov →](https://sam.gov/search/?index=opp&keywords=Korea&sort=-modifiedDate)
 
-0 new Korea notices (188-row scan; newest publish still 2026-11-26). Closing soon:
+0 new Korea notices (113-row scan; newest publish still 2026-11-26). Closing soon:
 
-**ITM of Fire Alarm, Camp Humphreys** — Solicitation · W51LL527RA003 · *closes 2026-12-28*
-**Two 3.5-Ton Bucket Trucks** — Combined Synopsis/Solicitation · W90VN927QA004 · *closes 2026-12-09*
-**USNS SACAGAWEA (T-AKE 2) VRA KR** — Solicitation · N6264927RK001 · *closes 2026-12-03*
-**1.3B PACOM Bunkers — Amendment 0003** — Combined Synopsis/Solicitation · SPE608-27-R-0201-0003 · *due 2026-12-04*
-**Medical Appointment Clerk Services, 51st MDG Osan AB** — Combined Synopsis/Solicitation · HT941027QE009 · *closes 2026-12-02*
-**Chemistry/Immunology Reagents & Analyzer** — Special Notice · HT941027N0014 · *closes 2026-12-03*
-**Maintenance/Repair of Anesthesia Units, Brian D. Allgood ACH** — Combined Synopsis/Solicitation · HT941027QE001 · *closes 2026-12-04*
-**Submarine C4ISR Systems Tech Support, Installation & Modernization** — Sources Sought · N65236-26-RFPREQ-LSUBP00035-0009 · *closes 2026-12-11*
-**PACAF Fighter Simulator Instructor Pilot** — Sources Sought · Sim-IPII · *closes 2026-12-03*
 **Asbestos Removal Supervision Service** — Solicitation · 19KS7027Q0007 · *closes 2026-11-30*
+**Medical Appointment Clerk Services, 51st MDG Osan AB** — Combined Synopsis/Solicitation · HT941027QE009 · *closes 2026-12-02*
+**USNS SACAGAWEA (T-AKE 2) VRA KR** — Solicitation · N6264927RK001 · *closes 2026-12-03*
+**Chemistry/Immunology Reagents & Analyzer** — Special Notice · HT941027N0014 · *closes 2026-12-03*
+**PACAF Fighter Simulator Instructor Pilot** — Sources Sought · Sim-IPII · *closes 2026-12-03*
+**1.3B PACOM Bunkers — Amendment 0003** — Combined Synopsis/Solicitation · SPE608-27-R-0201-0003 · *due 2026-12-04*
+**Maintenance/Repair of Anesthesia Units, Brian D. Allgood ACH** — Combined Synopsis/Solicitation · HT941027QE001 · *closes 2026-12-04*
+**Two 3.5-Ton Bucket Trucks** — Combined Synopsis/Solicitation · W90VN927QA004 · *closes 2026-12-09*
+**Submarine C4ISR Systems Tech Support, Installation & Modernization** — Sources Sought · N65236-26-RFPREQ-LSUBP00035-0009 · *closes 2026-12-11*
+**ITM of Fire Alarm, Camp Humphreys** — Solicitation · W51LL527RA003 · *closes 2026-12-28*
 
 *USACISA-P 1 hit (2020 J&A, inactive) · CENTRIXS-K 0 active (7 historical) · CX-K 0 active (3 historical) · NAICS 541512/541513/541519: no Korea-based notices. USAspending: latest USACISA-P award still W91QVN25FA418 (SAIC, 2025-08-01 → 2026-04-30, expired, no successor). OrangeSlices: USACISA-P — 2 results (Oct 2025), nothing new.*
 
