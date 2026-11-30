@@ -1,5 +1,5 @@
 ---
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 **US Currency Exchange Rate:**
@@ -8,19 +8,19 @@ date: 2026-11-30
 <br>
 
 **Mastercard Exchange Rate:**
-- 1 USD = 1,389.66 KRW
+- 1 USD = 1,388.12 KRW
 
 <br>
 
 **KEB Hana Exchange Rate:**
-- 1 USD = 1,325.40 KRW (electronic transfer)
-- 1 USD = 1,315.08 KRW (cash at branch)
+- 1 USD = 1,314.60 KRW (electronic transfer)
+- 1 USD = 1,304.37 KRW (cash at branch)
 
 <br>
 
 | Provider | Balance | Spend |
 |----------|---------|-------|
-| DeepSeek | $51.82 | — |
+| DeepSeek | $51.79 | — |
 | OpenRouter | $1.62 | $73.38 |
 
 <br>
@@ -39,7 +39,7 @@ date: 2026-11-30
 
 **🔴 Korea Job Postings** — [View postings →](https://careers-empowerai.icims.com/jobs/search?hashed=-435597316)
 
-0 Korea roles, 17th day — Jongno-gu search returns "No Results."
+0 Korea roles, 18th day — full board sweep (221 openings, 12 pages) shows no Korea location and no Korea tokens.
 
 <br>
 
@@ -82,8 +82,9 @@ No new release. Newest item is still *Top CFO to Watch* (Oct 26).
 
 [Search SAM.gov →](https://sam.gov/search/?index=opp&keywords=Korea&sort=-modifiedDate)
 
-0 new Korea notices (113-row scan; newest publish still 2026-11-26). Closing soon:
+1 new Korea notice (115-row active sweep; all 10 prior rows re-verified active). Closing soon:
 
+**Notice of Intent to Sole Source Republic of Korea National Red Cross** — Special Notice · HT941027N0015 · *closes 2026-12-14*
 **Asbestos Removal Supervision Service** — Solicitation · 19KS7027Q0007 · *closes 2026-11-30*
 **Medical Appointment Clerk Services, 51st MDG Osan AB** — Combined Synopsis/Solicitation · HT941027QE009 · *closes 2026-12-02*
 **USNS SACAGAWEA (T-AKE 2) VRA KR** — Solicitation · N6264927RK001 · *closes 2026-12-03*
@@ -101,7 +102,7 @@ No new release. Newest item is still *Top CFO to Watch* (Oct 26).
 
 **🟢 Insights** — [Browse all →](https://www.empower.ai/insights/)
 
-No new items since Oct 26 (51 total). Newest: *Top CFO to Watch 2026* (Oct 26) · *$205M DCSA contract* (Oct 8) · *Client Zero Governance Brief* (Sep 24) · *Agentic era / CTO* (Sep 21).
+No new items since Oct 26 (47 linked items). Newest: *Top CFO to Watch 2026* (Oct 26) · *$205M DCSA contract* (Oct 8) · *ISG Provider Lens 2026* (Sep 16) · *Client Zero Governance Brief* (Sep 24).
 
 Upcoming: **AFCEA Alamo ACE, San Antonio, Dec 7–10** — Jennifer Sample keynotes Tue Dec 8, booth #58.
 
