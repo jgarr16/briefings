@@ -1,5 +1,5 @@
 ---
-date: 2026-12-01
+date: 2026-12-02
 ---
 
 **US Currency Exchange Rate:**
@@ -8,19 +8,19 @@ date: 2026-12-01
 <br>
 
 **Mastercard Exchange Rate:**
-- 1 USD = 1,388.12 KRW
+- 1 USD = 1,389.66 KRW
 
 <br>
 
 **KEB Hana Exchange Rate:**
-- 1 USD = 1,314.60 KRW (electronic transfer)
-- 1 USD = 1,304.37 KRW (cash at branch)
+- 1 USD = 1,315.40 KRW (electronic transfer)
+- 1 USD = 1,305.16 KRW (cash at branch)
 
 <br>
 
 | Provider | Balance | Spend |
 |----------|---------|-------|
-| DeepSeek | $51.79 | — |
+| DeepSeek | $51.77 | — |
 | OpenRouter | $1.62 | $73.38 |
 
 <br>
@@ -39,7 +39,7 @@ date: 2026-12-01
 
 **🔴 Korea Job Postings** — [View postings →](https://careers-empowerai.icims.com/jobs/search?hashed=-435597316)
 
-0 Korea roles, 18th day — full board sweep (221 openings, 12 pages) shows no Korea location and no Korea tokens.
+0 Korea roles, 19th day — full board sweep (12 pages) shows no Korea location and no Korea tokens.
 
 <br>
 
@@ -82,7 +82,7 @@ No new release. Newest item is still *Top CFO to Watch* (Oct 26).
 
 [Search SAM.gov →](https://sam.gov/search/?index=opp&keywords=Korea&sort=-modifiedDate)
 
-1 new Korea notice (115-row active sweep; all 10 prior rows re-verified active). Closing soon:
+No new Korea notices (115-row active sweep; all 11 prior rows re-verified active). Closing soon:
 
 **Notice of Intent to Sole Source Republic of Korea National Red Cross** — Special Notice · HT941027N0015 · *closes 2026-12-14*
 **Asbestos Removal Supervision Service** — Solicitation · 19KS7027Q0007 · *closes 2026-11-30*
@@ -96,13 +96,13 @@ No new release. Newest item is still *Top CFO to Watch* (Oct 26).
 **Submarine C4ISR Systems Tech Support, Installation & Modernization** — Sources Sought · N65236-26-RFPREQ-LSUBP00035-0009 · *closes 2026-12-11*
 **ITM of Fire Alarm, Camp Humphreys** — Solicitation · W51LL527RA003 · *closes 2026-12-28*
 
-*USACISA-P 1 hit (2020 J&A, inactive) · CENTRIXS-K 0 active (7 historical) · CX-K 0 active (3 historical) · NAICS 541512/541513/541519: no Korea-based notices. USAspending: latest USACISA-P award still W91QVN25FA418 (SAIC, 2025-08-01 → 2026-04-30, expired, no successor). OrangeSlices: USACISA-P — 2 results (Oct 2025), nothing new.*
+*11 active Korea-relevant notices tracked (SAM.gov sweep: 115 active Korea rows). No new since last briefing. USACISA-P 1 hit (2020 J&A, inactive) · CENTRIXS-K 0 active (7 historical) · CX-K 0 active (3 historical) · NAICS 541512/541513/541519: no Korea-based notices. USAspending: latest USACISA-P award still W91QVN25FA418 (SAIC, 2025-08-01 → 2026-04-30, expired, no successor). MAPS awards expected ~Sep 2026. OrangeSlices: USACISA-P — 2 results (Oct 2025), nothing new.*
 
 <br>
 
 **🟢 Insights** — [Browse all →](https://www.empower.ai/insights/)
 
-No new items since Oct 26 (47 linked items). Newest: *Top CFO to Watch 2026* (Oct 26) · *$205M DCSA contract* (Oct 8) · *ISG Provider Lens 2026* (Sep 16) · *Client Zero Governance Brief* (Sep 24).
+No new items since Oct 26 (51 linked items). Newest: *Top CFO to Watch 2026* (Oct 26) · *$205M DCSA contract* (Oct 8) · *ISG Provider Lens 2026* (Sep 16) · *Client Zero Governance Brief* (Sep 24).
 
 Upcoming: **AFCEA Alamo ACE, San Antonio, Dec 7–10** — Jennifer Sample keynotes Tue Dec 8, booth #58.
 
