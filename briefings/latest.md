@@ -1,5 +1,5 @@
 ---
-date: 2026-12-03
+date: 2026-12-04
 ---
 
 **US Currency Exchange Rate:**
@@ -8,19 +8,19 @@ date: 2026-12-03
 <br>
 
 **Mastercard Exchange Rate:**
-- 1 USD = 1,388.12 KRW
+- 1 USD = 1389.66 KRW
 
 <br>
 
 **KEB Hana Exchange Rate:**
-- 1 USD = 1,313.70 KRW (electronic transfer)
-- 1 USD = 1,303.49 KRW (cash at branch)
+- 1 USD = 1,307.80 KRW (electronic transfer)
+- 1 USD = 1,297.59 KRW (cash at branch)
 
 <br>
 
 | Provider | Balance | Spend |
 |----------|---------|-------|
-| DeepSeek | $51.74 | — |
+| DeepSeek | $51.69 | — |
 | OpenRouter | $1.62 | $73.38 |
 
 🔴 OpenRouter: $1.62 left of $75 (98% used).
@@ -41,7 +41,7 @@ date: 2026-12-03
 
 **🔴 Korea Job Postings** — [View postings →](https://careers-empowerai.icims.com/jobs/search?hashed=-435597316)
 
-0 Korea roles, 20th day — full board sweep (166 openings, 12 pages) shows no Korea location and no Korea tokens.
+0 Korea roles, 21st day — full board sweep (221 openings, 12 pages) shows no Korea location and no Korea tokens.
 
 <br>
 
@@ -84,9 +84,10 @@ No new release. Newest item is still *Top CFO to Watch* (Oct 26).
 
 [Search SAM.gov →](https://sam.gov/search/?index=opp&keywords=Korea&sort=-modifiedDate)
 
-No new Korea notices (135 active rows, 108 Korea-relevant; none posted since Dec 1). Closing soon:
+No new Korea notices (728 active rows scanned, 114 Korea-relevant; none posted since Dec 1). Closing soon:
 
-**USNS SACAGAWEA (T-AKE 2) VRA KR** — Solicitation · N6264927RK001 · *closes 2026-12-03*
+**USNS SACAGAWEA (T-AKE 2) VRA KR** — Solicitation · N6264927RK001 · *closes 2026-12-03 · deadline passed*
+**Medical Appointment Clerk Services, 51st Medical Group, Osan AB** — Combined Synopsis/Solicitation · HT941027QE009 · *closes 2026-12-04*
 **Maintenance/Repair of Anesthesia Units, Brian D. Allgood ACH** — Combined Synopsis/Solicitation · HT941027QE001 · *closes 2026-12-04*
 **COOK SERVICES** — Solicitation · 19KS7027Q0005 · *closes 2026-12-08*
 **Two 3.5-Ton Bucket Trucks** — Combined Synopsis/Solicitation · W90VN927QA004 · *closes 2026-12-09*
@@ -94,13 +95,13 @@ No new Korea notices (135 active rows, 108 Korea-relevant; none posted since Dec
 
 Watching: **USFK C4I Communication Tower and Facility Maintenance CY27** — Solicitation · W91QVN26QXXXX (1 active USFK C4I hit).
 
-*USACISA-P 0 active (1 historical, inactive) · CENTRIXS-K 0 active · CX-K 0 active · NAICS 541512/541513/541519: no Korea-based notices. USAspending: latest USACISA-P award still W91QVN25FA418 (SAIC, 2025-08-01 → 2026-04-30, expired, no successor). OrangeSlices: blocked (HTTP 403), no new results retrievable.*
+*6 rows carried, 0 new since last briefing. USACISA-P 0 active (1 historical, inactive) · CENTRIXS-K 0 active · CX-K 0 active · NAICS 541512/541513/541519: no Korea-based notices. USAspending: latest USACISA-P award still W91QVN25FA418 (SAIC, 2025-08-01 → 2026-04-30, expired, no successor). MAPS awards expected ~Sep 2026. OrangeSlices: 2 USACISA-P results, both Oct 2025 — no new articles.*
 
 <br>
 
 **🟢 Insights** — [Browse all →](https://www.empower.ai/insights/)
 
-No new items since Oct 26 (47 in sitemap). Newest: *Top CFO to Watch 2026* (Oct 26) · *$205M DCSA contract* (Oct 8) · *Client Zero Governance Brief* (Sep 24) · *Agentic era: Jennifer Sample* (Sep 21).
+No new items since Oct 26 (51 in list). Newest: *Top CFO to Watch 2026* (Oct 26) · *$205M DCSA contract* (Oct 8) · *AI Teammate Governance Brief* (Sep 24) · *Agentic era: Jennifer Sample* (Sep 21).
 
 Upcoming: **AFCEA Alamo ACE, San Antonio, Dec 7–10** — Jennifer Sample keynotes Tue Dec 8, booth #58.
 
