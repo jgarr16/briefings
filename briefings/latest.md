@@ -11,14 +11,9 @@ date: 2026-12-11
 
 <br>
 
-**Mastercard Exchange Rate:**
-- 1 USD = data unavailable
-
-<br>
-
 **KEB Hana Exchange Rate:**
-- 1 USD = 1,312.80 KRW (electronic transfer)
-- 1 USD = 1,302.51 KRW (cash at branch)
+- 1 USD = 1,313.10 KRW (electronic transfer)
+- 1 USD = 1,302.80 KRW (cash at branch)
 
 <br>
 
