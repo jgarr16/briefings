@@ -1,5 +1,5 @@
 ---
-date: 2026-12-11
+date: 2026-12-12
 ---
 
 <h1 align="center">Daily Briefing</h1>
@@ -26,8 +26,4 @@ date: 2026-12-11
 
 <br>
 
-| Number | Balance | Minutes |
-|--------|---------|---------|
-| +1 (707) 945 2971 | $19.65 | 300/300 |
-| +1 (650) 309 9758 | $0 | 300/300 |
-| +1 (650) 390 5537 | $0 | Unlimited |
+Tello: data unavailable (crash)
