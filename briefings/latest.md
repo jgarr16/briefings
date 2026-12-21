@@ -1,5 +1,5 @@
 ---
-date: 2026-12-21
+date: 2026-12-22
 ---
 
 <h1 align="center">Daily Briefing</h1>
@@ -12,8 +12,8 @@ date: 2026-12-21
 <br>
 
 **KEB Hana Exchange Rate:**
-- 1 USD = 1,331.90 KRW (electronic transfer)
-- 1 USD = 1,321.47 KRW (cash at branch)
+- 1 USD = 1,322.00 KRW (electronic transfer)
+- 1 USD = 1,311.64 KRW (cash at branch)
 
 <br>
 
@@ -26,4 +26,8 @@ date: 2026-12-21
 
 <br>
 
-Tello: data unavailable (crash)
+| Number | Balance | Minutes |
+|--------|---------|---------|
+| +1 (707) 945 2971 | $19.65 | 296/300 |
+| +1 (650) 309 9758 | $0 | 300/300 |
+| +1 (650) 390 5537 - JG - MV | $0 | 240/300 |
