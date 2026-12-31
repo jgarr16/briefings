@@ -1,5 +1,5 @@
 ---
-date: 2026-12-31
+date: 2027-01-01
 ---
 
 <h1 align="center">Daily Briefing</h1>
@@ -12,22 +12,18 @@ date: 2026-12-31
 <br>
 
 **KEB Hana Exchange Rate:**
-- 1 USD = 1,322.80 KRW (electronic transfer)
-- 1 USD = 1,312.43 KRW (cash at branch)
+- 1 USD = 1,318.20 KRW (electronic transfer)
+- 1 USD = 1,307.91 KRW (cash at branch)
 
 <br>
 
 | Provider | Balance | Spend |
 |----------|---------|-------|
-| DeepSeek | $50.74 | — |
+| DeepSeek | $50.52 | — |
 | OpenRouter | $1.62 | $73.38 |
 
 🔴 OpenRouter: $1.62 left of $75 (98% used).
 
 <br>
 
-| Number | Balance | Minutes |
-|--------|---------|---------|
-| +1 (707) 945 2971 | $19.65 | 296/300 |
-| +1 (650) 309 9758 | $0 | 300/300 |
-| +1 (650) 390 5537 - JG - MV | $0 | 28/300 |
+Tello: data unavailable (crash)
